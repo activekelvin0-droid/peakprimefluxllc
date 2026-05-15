@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Peak Prime Flux LLC — Global Digital Commerce</title>
+<meta name="description" content="Peak Prime Flux LLC is an international e-commerce company headquartered in Florida, operating direct-to-consumer brands across multiple markets." />
+<meta name="robots" content="index, follow" />
+<meta property="og:title" content="Peak Prime Flux LLC" />
+<meta property="og:description" content="International e-commerce operator. Florida, United States." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #f8fafc;
+    --border: #e5e7eb;
+    --border-soft: #eef0f3;
+    --text: #0f172a;
+    --text-soft: #475569;
+    --text-mute: #94a3b8;
+    --brand: #0f172a;
+    --accent: #0ea5e9;
+    --green: #16a34a;
+    --radius: 14px;
+    --max: 1140px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  a { color: inherit; text-decoration: none; }
+  .container { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* ── Header ─────────────────────────────────────────────────────────── */
+  header {
+    position: sticky; top: 0; z-index: 30;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: saturate(180%) blur(12px);
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 0;
+  }
+  .brand {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 800; letter-spacing: -0.01em; font-size: 16px;
+  }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 8px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0ea5e9 130%);
+    display: grid; place-items: center;
+    color: #fff; font-size: 13px; font-weight: 800;
+    box-shadow: 0 1px 0 rgba(255,255,255,0.4) inset, 0 6px 16px -8px rgba(15,23,42,0.5);
+  }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a {
+    color: var(--text-soft); font-size: 14px; font-weight: 500;
+    transition: color .15s ease;
+  }
+  .nav-links a:hover { color: var(--text); }
+  .cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--brand); color: #fff;
+    padding: 10px 16px; border-radius: 999px;
+    font-size: 13px; font-weight: 600;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .cta:hover { background: #1e293b; }
+  .cta.outline {
+    background: transparent; color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .cta.outline:hover { background: #f1f5f9; }
+  @media (max-width: 720px) {
+    .nav-links { display: none; }
+  }
+
+  /* ── Hero ───────────────────────────────────────────────────────────── */
+  .hero { padding: 96px 0 80px; }
+  .hero h1 {
+    font-size: clamp(40px, 6vw, 64px);
+    line-height: 1.05; letter-spacing: -0.025em;
+    font-weight: 800; margin: 0 0 22px;
+    max-width: 900px;
+  }
+  .hero .lead {
+    font-size: clamp(16px, 1.5vw, 19px);
+    color: var(--text-soft); max-width: 680px; margin: 0 0 32px;
+  }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 12px; border-radius: 999px;
+    background: #ecfdf5; color: #047857;
+    font-size: 12px; font-weight: 600;
+    border: 1px solid #d1fae5;
+    margin-bottom: 24px;
+  }
+  .pill .dot {
+    width: 7px; height: 7px; border-radius: 999px; background: #10b981;
+    box-shadow: 0 0 0 4px rgba(16,185,129,0.18);
+  }
+
+  /* ── Section primitives ─────────────────────────────────────────────── */
+  section { padding: 80px 0; border-top: 1px solid var(--border-soft); }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--text-mute); margin-bottom: 14px;
+  }
+  h2 {
+    font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.1; letter-spacing: -0.02em;
+    font-weight: 800; margin: 0 0 18px;
+    max-width: 720px;
+  }
+  .section-lead {
+    color: var(--text-soft); font-size: 17px; max-width: 720px; margin: 0;
+  }
+  .section-grid {
+    display: grid; gap: 48px;
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .section-grid { grid-template-columns: 1fr; gap: 24px; }
+  }
+
+  /* ── Stats ──────────────────────────────────────────────────────────── */
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 1px; background: var(--border);
+    border: 1px solid var(--border); border-radius: var(--radius);
+    overflow: hidden; margin-top: 36px;
+  }
+  .stat {
+    background: #fff; padding: 26px 22px;
+  }
+  .stat .v {
+    font-size: 28px; font-weight: 800; letter-spacing: -0.02em;
+    color: var(--text); line-height: 1;
+  }
+  .stat .l {
+    color: var(--text-soft); font-size: 13px; margin-top: 8px;
+  }
+  @media (max-width: 720px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* ── Operations cards ───────────────────────────────────────────────── */
+  .cards {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 16px; margin-top: 36px;
+  }
+  .card {
+    background: #fff; border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 26px;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .card:hover { border-color: #cbd5e1; }
+  .card .icon {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: #f1f5f9; color: #0f172a;
+    display: grid; place-items: center; margin-bottom: 14px;
+  }
+  .card h3 {
+    margin: 0 0 6px; font-size: 17px; font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .card p { margin: 0; color: var(--text-soft); font-size: 14.5px; }
+  @media (max-width: 720px) { .cards { grid-template-columns: 1fr; } }
+
+  /* ── Company info ───────────────────────────────────────────────────── */
+  #company { background: var(--bg-alt); }
+  .info {
+    background: #fff; border: 1px solid var(--border);
+    border-radius: var(--radius); overflow: hidden;
+  }
+  .info-head {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 16px;
+    padding: 22px 24px; border-bottom: 1px solid var(--border-soft);
+  }
+  .info-head .title { font-weight: 700; letter-spacing: -0.01em; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #ecfdf5; color: #047857;
+    padding: 6px 12px; border-radius: 999px;
+    font-size: 12px; font-weight: 600;
+    border: 1px solid #d1fae5;
+  }
+  .badge .dot { width: 7px; height: 7px; border-radius: 999px; background: #10b981; }
+  .info-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+  }
+  .info-row {
+    padding: 18px 24px;
+    border-top: 1px solid var(--border-soft);
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .info-row:nth-child(odd) { border-right: 1px solid var(--border-soft); }
+  .info-row .k {
+    font-size: 12px; font-weight: 600; color: var(--text-mute);
+    text-transform: uppercase; letter-spacing: 0.08em;
+  }
+  .info-row .v {
+    font-size: 14.5px; color: var(--text); font-weight: 500;
+  }
+  @media (max-width: 720px) {
+    .info-grid { grid-template-columns: 1fr; }
+    .info-row:nth-child(odd) { border-right: 0; }
+  }
+
+  /* ── Management ─────────────────────────────────────────────────────── */
+  .member {
+    display: flex; align-items: center; gap: 16px;
+    background: #fff; border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 20px 22px;
+    margin-top: 14px;
+  }
+  .avatar {
+    width: 46px; height: 46px; border-radius: 999px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #fff; display: grid; place-items: center;
+    font-weight: 700; letter-spacing: 0.04em; font-size: 14px;
+    flex-shrink: 0;
+  }
+  .member-name { font-weight: 700; letter-spacing: -0.01em; }
+  .member-role { color: var(--text-soft); font-size: 13px; margin-top: 2px; }
+
+  /* ── Contact ────────────────────────────────────────────────────────── */
+  #contact { background: var(--bg-alt); }
+  .contact-box {
+    background: #0f172a; color: #fff;
+    border-radius: var(--radius);
+    padding: 44px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 24px;
+  }
+  .contact-box h2 { color: #fff; margin: 0 0 8px; }
+  .contact-box p { color: #cbd5e1; margin: 0; max-width: 520px; }
+  .contact-box .cta { background: #fff; color: #0f172a; }
+  .contact-box .cta:hover { background: #f1f5f9; }
+
+  /* ── Footer ─────────────────────────────────────────────────────────── */
+  footer {
+    padding: 36px 0 48px;
+    border-top: 1px solid var(--border-soft);
+    color: var(--text-soft); font-size: 13px;
+  }
+  .footer-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .footer-meta { color: var(--text-mute); font-size: 12px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="brand">
+      <span class="brand-mark">PF</span>
+      <span>Peak Prime Flux</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#operations">Operations</a>
+      <a href="#company">Company</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="cta">Get in touch</a>
+  </div>
+</header>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────── -->
+<main class="hero">
+  <div class="container">
+    <span class="pill"><span class="dot"></span> Active · Florida, United States</span>
+    <h1>Building scalable digital commerce, globally.</h1>
+    <p class="lead">
+      Peak Prime Flux LLC is an international e-commerce company headquartered in Florida,
+      operating direct-to-consumer brands across multiple markets in North America and Europe.
+    </p>
+    <div class="hero-actions">
+      <a href="#operations" class="cta">Explore operations</a>
+      <a href="#company" class="cta outline">Company details</a>
+    </div>
+  </div>
+</main>
+
+<!-- ── About ────────────────────────────────────────────────────────── -->
+<section id="about">
+  <div class="container">
+    <div class="section-grid">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>A digital company built for global commerce.</h2>
+      </div>
+      <div>
+        <p class="section-lead">
+          Founded in 2026 and registered in the State of Florida, Peak Prime Flux LLC operates
+          online retail storefronts that serve customers across the United States, Europe, and
+          other international markets.
+        </p>
+        <p class="section-lead" style="margin-top: 18px;">
+          We focus on building and operating digital-first consumer brands — handling everything
+          from sourcing and inventory management to international logistics, customer support,
+          and post-sale operations.
+        </p>
+        <p class="section-lead" style="margin-top: 18px;">
+          Our infrastructure is designed to scale: from our Florida headquarters, we manage
+          fulfillment partnerships, payment processing, and customer service workflows that
+          deliver a consistent experience across every market we serve.
+        </p>
+
+        <div class="stats">
+          <div class="stat"><div class="v">2+</div><div class="l">Continents served</div></div>
+          <div class="stat"><div class="v">100%</div><div class="l">In-house operations</div></div>
+          <div class="stat"><div class="v">24/7</div><div class="l">Digital availability</div></div>
+          <div class="stat"><div class="v">USD</div><div class="l">Operating currency</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Operations ───────────────────────────────────────────────────── -->
+<section id="operations">
+  <div class="container">
+    <div class="section-grid">
+      <div>
+        <span class="eyebrow">Operations</span>
+        <h2>Operations across the digital retail stack.</h2>
+      </div>
+      <div>
+        <p class="section-lead">
+          Every function that touches the customer — from the storefront to the doorstep —
+          runs through systems we own and operate.
+        </p>
+
+        <div class="cards">
+          <div class="card">
+            <div class="icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </div>
+            <h3>E-commerce operations</h3>
+            <p>Storefront management, catalog operations, conversion optimization, and checkout reliability across multiple direct-to-consumer brands.</p>
+          </div>
+          <div class="card">
+            <div class="icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3>International logistics</h3>
+            <p>Cross-border fulfillment partnerships, customs handling, and last-mile delivery coordination across North America and Europe.</p>
+          </div>
+          <div class="card">
+            <div class="icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <h3>Customer support</h3>
+            <p>Multilingual customer service workflows, post-sale operations, and returns management — supported 24/7 across all time zones.</p>
+          </div>
+          <div class="card">
+            <div class="icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>Brand development</h3>
+            <p>End-to-end brand creation: identity design, performance marketing, growth analytics, and the ongoing iteration that compounds over time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Company ──────────────────────────────────────────────────────── -->
+<section id="company">
+  <div class="container">
+    <div class="section-grid">
+      <div>
+        <span class="eyebrow">Company</span>
+        <h2>Registered in Florida, structured for growth.</h2>
+      </div>
+      <div>
+        <p class="section-lead">
+          Peak Prime Flux LLC is a Florida-registered limited liability company in good standing
+          with the State of Florida and the United States Internal Revenue Service.
+        </p>
+
+        <div class="info" style="margin-top: 28px;">
+          <div class="info-head">
+            <div class="title">Peak Prime Flux LLC — Registration</div>
+            <span class="badge"><span class="dot"></span> Active · In Good Standing</span>
+          </div>
+          <div class="info-grid">
+            <div class="info-row">
+              <span class="k">Legal Name</span>
+              <span class="v">Peak Prime Flux LLC</span>
+            </div>
+            <div class="info-row">
+              <span class="k">Entity Type</span>
+              <span class="v">Limited Liability Company (LLC)</span>
+            </div>
+            <div class="info-row">
+              <span class="k">State of Formation</span>
+              <span class="v">Florida, United States</span>
+            </div>
+            <div class="info-row">
+              <span class="k">Document Number</span>
+              <span class="v">L26000214226</span>
+            </div>
+            <div class="info-row">
+              <span class="k">EIN (Federal Tax ID)</span>
+              <span class="v">36-5177446</span>
+            </div>
+            <div class="info-row">
+              <span class="k">Effective Date</span>
+              <span class="v">April 01, 2026</span>
+            </div>
+            <div class="info-row">
+              <span class="k">Principal Office</span>
+              <span class="v">9380 SW 72nd St, Suite B 214<br/>Miami, FL 33173</span>
+            </div>
+            <div class="info-row">
+              <span class="k">Mailing Address</span>
+              <span class="v">7901 4th St N, Suite 300<br/>St. Petersburg, FL 33702</span>
+            </div>
+            <div class="info-row">
+              <span class="k">Registered Agent</span>
+              <span class="v">Northwest Registered Agent LLC<br/>7901 4th St N, Suite 300, St. Petersburg, FL 33702</span>
+            </div>
+            <div class="info-row">
+              <span class="k">Operating Currency</span>
+              <span class="v">United States Dollar (USD)</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 36px;">
+          <span class="eyebrow">Management</span>
+          <div class="member">
+            <div class="avatar">PP</div>
+            <div>
+              <div class="member-name">Company Management</div>
+              <div class="member-role">Authorized Managing Member (Sole Member)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ──────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-box">
+      <div>
+        <h2>Get in touch.</h2>
+        <p>For business inquiries, partnership opportunities, supplier proposals, or operational matters, reach our administrative team directly.</p>
+      </div>
+      <a href="mailto:administrador@peakprimeflux.com" class="cta">administrador@peakprimeflux.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ───────────────────────────────────────────────────────── -->
+<footer>
+  <div class="container footer-inner">
+    <div>© 2026 Peak Prime Flux LLC — All rights reserved.</div>
+    <div class="footer-meta">Florida LLC · Doc. L26000214226 · EIN 36-5177446</div>
+  </div>
+</footer>
+
+</body>
+</html>
