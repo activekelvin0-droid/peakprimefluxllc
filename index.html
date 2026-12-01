@@ -13,6 +13,69 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/styles.css" />
+<style>
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 36px;
+    align-items: stretch;
+  }
+  .pricing-card {
+    position: relative;
+    background: #fff; border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 28px 24px;
+    display: flex; flex-direction: column;
+  }
+  .pricing-card:hover { border-color: #cbd5e1; }
+  .pricing-card.highlight {
+    border-color: #0f172a;
+    background: #0f172a; color: #fff;
+  }
+  .pricing-card.highlight h3,
+  .pricing-card.highlight .price,
+  .pricing-card.highlight .period { color: #fff; }
+  .pricing-card.highlight .feature-list li { color: #cbd5e1; }
+  .pricing-card.highlight .feature-list li::before { color: #10b981; }
+  .pricing-card.highlight .cta { background: #fff; color: #0f172a; }
+  .pricing-card.highlight .cta:hover { background: #f1f5f9; }
+  .pricing-card .top-badge {
+    position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+    background: #10b981; color: #fff;
+    padding: 5px 14px; border-radius: 999px;
+    font-size: 11px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    box-shadow: 0 4px 12px -4px rgba(16,185,129,0.5);
+  }
+  .pricing-card h3 {
+    font-size: 17px; font-weight: 700;
+    margin: 0 0 14px; min-height: 48px;
+  }
+  .pricing-card .price {
+    font-size: 40px; font-weight: 800; letter-spacing: -0.02em;
+    margin: 0 0 2px;
+  }
+  .pricing-card .price .cents { font-size: 22px; font-weight: 700; }
+  .pricing-card .period {
+    font-size: 13px; color: var(--text-soft);
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .pricing-card.highlight .period {
+    color: #94a3b8;
+    border-bottom-color: rgba(148,163,184,0.2);
+  }
+  .pricing-card .feature-list { margin-bottom: 24px; }
+  .pricing-card .feature-list li { font-size: 13.5px; }
+  .pricing-card .cta { width: 100%; justify-content: center; margin-top: auto; }
+  @media (max-width: 1024px) {
+    .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .pricing-grid { grid-template-columns: 1fr; }
+  }
+</style>
 </head>
 <body>
 
@@ -100,57 +163,92 @@
   </div>
 </section>
 
-<!-- Plans preview -->
+<!-- Plans preview — full 4-plan grid, mirrors /pricing -->
 <section id="plans-preview">
   <div class="container">
-    <div class="section-grid">
-      <div>
+    <div style="max-width: 780px; margin: 0 auto 8px;">
+      <div style="text-align: center;">
         <span class="eyebrow">Four plans</span>
-        <h2>Upgrade or extend your access.</h2>
       </div>
-      <div>
-        <p class="section-lead">
-          Every plan is a recurring subscription in US dollars, billed by
-          Peak Prime Flux LLC. Each higher tier includes everything in the
-          plans below it. You can cancel at any time by email.
-        </p>
-
-        <div class="products">
-          <div class="product">
-            <span class="tag">30 days</span>
-            <h3>Library Access</h3>
-            <div class="price">$10.99 <span>USD</span></div>
-            <div class="price-sub">Recurring · every 30 days</div>
-            <p class="desc">Base library of guides and short courses, weekly new releases, and email support within one business day.</p>
-            <a href="/pricing" class="cta">See full plan</a>
-          </div>
-
-          <div class="product">
-            <span class="tag">90 days</span>
-            <h3>Quarterly + Archive</h3>
-            <div class="price">$17.99 <span>USD</span></div>
-            <div class="price-sub">Recurring · every 90 days</div>
-            <p class="desc">Everything in Library Access plus the full archive of past releases and downloadable PDF workbooks.</p>
-            <a href="/pricing" class="cta">See full plan</a>
-          </div>
-
-          <div class="product featured">
-            <span class="tag">Top</span>
-            <h3>All-Access + Daily Drops</h3>
-            <div class="price">$47.99 <span>USD</span></div>
-            <div class="price-sub">Recurring · every 30 days</div>
-            <p class="desc">Everything above, plus an All-Access exclusive feed, daily live drops from our editors, and first looks at new programs.</p>
-            <a href="/pricing" class="cta">See all four plans</a>
-          </div>
-        </div>
-
-        <p style="margin-top: 20px; color: var(--text-mute); font-size: 13.5px;">
-          A fourth plan — <strong>Specialist Bundle + 42 Programs ($26.99 / 30
-          days)</strong> — sits between Quarterly and All-Access.
-          <a href="/pricing">See the full comparison on the pricing page</a>.
-        </p>
-      </div>
+      <h2 style="text-align: center; margin: 0 auto 14px;">
+        Upgrade or extend your access.
+      </h2>
+      <p style="color: var(--text-soft); font-size: 17px; text-align: center; margin: 0 auto 8px;">
+        Every plan is a recurring subscription in US dollars, billed by
+        Peak Prime Flux LLC. Each higher tier includes everything in the
+        plans below it. Cancel any time by email.
+      </p>
     </div>
+
+    <div class="pricing-grid">
+
+      <!-- Plan 1 -->
+      <div class="pricing-card">
+        <h3>Library Access</h3>
+        <div class="price">$10<span class="cents">.99</span></div>
+        <div class="period">Recurring · every 30 days</div>
+        <ul class="feature-list">
+          <li>Base library of guides &amp; short courses</li>
+          <li>Weekly new releases</li>
+          <li>Read on mobile, tablet &amp; desktop</li>
+          <li>Email support within one business day</li>
+          <li>Cancel any time by email</li>
+        </ul>
+        <a href="mailto:admin@peakprimefluxllc.online?subject=Library%20Access%20-%20start" class="cta">Start Library Access</a>
+      </div>
+
+      <!-- Plan 2 -->
+      <div class="pricing-card">
+        <h3>Quarterly + Archive</h3>
+        <div class="price">$17<span class="cents">.99</span></div>
+        <div class="period">Recurring · every 90 days</div>
+        <ul class="feature-list">
+          <li>Everything in Library Access</li>
+          <li>Full archive of past releases</li>
+          <li>Downloadable PDF workbooks</li>
+          <li>Priority weekday support</li>
+          <li>Cancel any time by email</li>
+        </ul>
+        <a href="mailto:admin@peakprimefluxllc.online?subject=Quarterly%20%2B%20Archive%20-%20start" class="cta">Unlock Quarterly</a>
+      </div>
+
+      <!-- Plan 3 -->
+      <div class="pricing-card">
+        <h3>Specialist Bundle + 42 Programs</h3>
+        <div class="price">$26<span class="cents">.99</span></div>
+        <div class="period">Recurring · every 30 days</div>
+        <ul class="feature-list">
+          <li>Everything in Quarterly + Archive</li>
+          <li>42 private practitioner programs</li>
+          <li>Dedicated member feed</li>
+          <li>Live Q&amp;A office hours twice a month</li>
+          <li>Cancel any time by email</li>
+        </ul>
+        <a href="mailto:admin@peakprimefluxllc.online?subject=Specialist%20Bundle%20%2B%2042%20Programs%20-%20start" class="cta">Unlock Specialist</a>
+      </div>
+
+      <!-- Plan 4 -->
+      <div class="pricing-card highlight">
+        <span class="top-badge">Top</span>
+        <h3>All-Access + Daily Drops</h3>
+        <div class="price">$47<span class="cents">.99</span></div>
+        <div class="period">Recurring · every 30 days</div>
+        <ul class="feature-list">
+          <li>Everything above</li>
+          <li>All-Access exclusive feed</li>
+          <li>Daily live drops from our editors</li>
+          <li>First look at new programs</li>
+          <li>Cancel any time by email</li>
+        </ul>
+        <a href="mailto:admin@peakprimefluxllc.online?subject=All-Access%20%2B%20Daily%20Drops%20-%20start" class="cta">Go All-Access</a>
+      </div>
+
+    </div>
+
+    <p style="margin-top: 28px; color: var(--text-mute); font-size: 13.5px; text-align: center;">
+      Prices are recurring charges for the stated period. Taxes may be added
+      at checkout. <a href="/pricing">Full comparison &amp; FAQ on the pricing page</a>.
+    </p>
   </div>
 </section>
 
