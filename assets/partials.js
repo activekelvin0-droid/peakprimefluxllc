@@ -11,15 +11,16 @@ document.addEventListener('DOMContentLoaded', () => {
               <span>Peak Prime Flux LLC</span>
             </div>
             <p>
-              A Florida-registered Limited Liability Company offering digital
-              educational products, business playbooks, and productivity resources.
+              A Florida-registered Limited Liability Company publishing a
+              subscription library of digital health and wellness guides.
             </p>
           </div>
           <div>
-            <h4>Product</h4>
+            <h4>Plans</h4>
             <ul>
-              <li><a href="/products">Catalog</a></li>
-              <li><a href="/products#pricing">Pricing</a></li>
+              <li><a href="/pricing">Pricing</a></li>
+              <li><a href="/#guides">What we publish</a></li>
+              <li><a href="/#how">How it works</a></li>
               <li><a href="/faq">FAQ</a></li>
             </ul>
           </div>
@@ -37,7 +38,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <li><a href="/terms">Terms of Service</a></li>
               <li><a href="/privacy">Privacy Policy</a></li>
               <li><a href="/refund">Refund Policy</a></li>
-              <li><a href="/disclaimer">Disclaimer</a></li>
+              <li><a href="/disclaimer">Health Disclaimer</a></li>
             </ul>
           </div>
         </div>
@@ -52,7 +53,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // Highlight active nav link
   const path = location.pathname.replace(/\/$/, '') || '/';
   document.querySelectorAll('.nav-links a').forEach((a) => {
-    const href = a.getAttribute('href').replace(/\/$/, '') || '/';
-    if (href === path) a.classList.add('active');
+    const href = a.getAttribute('href');
+    if (!href) return;
+    const hrefPath = href.split('#')[0].replace(/\/$/, '') || '/';
+    if (hrefPath === path) a.classList.add('active');
   });
 });
