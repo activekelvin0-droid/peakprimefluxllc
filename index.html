@@ -3,78 +3,27 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Peak Prime Flux LLC — Digital Health &amp; Wellness Guides</title>
-<meta name="description" content="Peak Prime Flux LLC publishes a subscription library of digital health and wellness guides on nutrition, movement, sleep, stress, and healthy aging. Florida LLC. Cancel any time." />
+<title>Peak Prime Flux LLC — Digital Education Products</title>
+<meta name="description" content="Peak Prime Flux LLC publishes three evergreen digital education products delivered as instant one-time downloads: PasoFirme (Spanish activity workbook), QuickDish (English recipe handbook), and GoldenViral (English content workbook). Florida LLC, EIN 36-5177446." />
 <meta name="robots" content="index, follow" />
-<meta property="og:title" content="Peak Prime Flux LLC — Digital Health &amp; Wellness Guides" />
-<meta property="og:description" content="Subscription library of digital health and wellness guides. Florida LLC. Cancel any time." />
+<meta property="og:title" content="Peak Prime Flux LLC — Digital Education Products" />
+<meta property="og:description" content="Three digital education products as instant one-time downloads. Florida LLC." />
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/assets/styles.css" />
 <style>
-  .pricing-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
-    margin-top: 36px;
-    align-items: stretch;
-  }
-  .pricing-card {
-    position: relative;
-    background: #fff; border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 28px 24px;
-    display: flex; flex-direction: column;
-  }
-  .pricing-card:hover { border-color: #cbd5e1; }
-  .pricing-card.highlight {
-    border-color: #0f172a;
-    background: #0f172a; color: #fff;
-  }
-  .pricing-card.highlight h3,
-  .pricing-card.highlight .price,
-  .pricing-card.highlight .period { color: #fff; }
-  .pricing-card.highlight .feature-list li { color: #cbd5e1; }
-  .pricing-card.highlight .feature-list li::before { color: #10b981; }
-  .pricing-card.highlight .cta { background: #fff; color: #0f172a; }
-  .pricing-card.highlight .cta:hover { background: #f1f5f9; }
-  .pricing-card .top-badge {
-    position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
-    background: #10b981; color: #fff;
-    padding: 5px 14px; border-radius: 999px;
-    font-size: 11px; font-weight: 700;
-    text-transform: uppercase; letter-spacing: 0.08em;
-    box-shadow: 0 4px 12px -4px rgba(16,185,129,0.5);
-  }
-  .pricing-card h3 {
-    font-size: 17px; font-weight: 700;
-    margin: 0 0 14px; min-height: 48px;
-  }
-  .pricing-card .price {
-    font-size: 40px; font-weight: 800; letter-spacing: -0.02em;
-    margin: 0 0 2px;
-  }
-  .pricing-card .price .cents { font-size: 22px; font-weight: 700; }
-  .pricing-card .period {
-    font-size: 13px; color: var(--text-soft);
-    margin-bottom: 20px;
-    padding-bottom: 20px;
-    border-bottom: 1px solid var(--border-soft);
-  }
-  .pricing-card.highlight .period {
-    color: #94a3b8;
-    border-bottom-color: rgba(148,163,184,0.2);
-  }
-  .pricing-card .feature-list { margin-bottom: 24px; }
-  .pricing-card .feature-list li { font-size: 13.5px; }
-  .pricing-card .cta { width: 100%; justify-content: center; margin-top: auto; }
-  @media (max-width: 1024px) {
-    .pricing-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 640px) {
-    .pricing-grid { grid-template-columns: 1fr; }
-  }
+  .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; align-items: stretch; }
+  .product-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 24px; display: flex; flex-direction: column; }
+  .product-card h3 { font-size: 18px; font-weight: 700; margin: 0 0 10px; }
+  .product-card .price { font-size: 36px; font-weight: 800; letter-spacing: -0.02em; margin: 6px 0 4px; }
+  .product-card .one-time { font-size: 12px; color: var(--text-soft); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px; }
+  .product-card p.desc { font-size: 14px; color: var(--text-soft); line-height: 1.55; margin: 0 0 20px; flex: 1; }
+  .product-card .cta { text-align: center; padding: 12px 18px; border-radius: 8px; background: #0f172a; color: #fff; font-weight: 600; text-decoration: none; }
+  .product-card .cta:hover { background: #1e293b; }
+  .product-card .ds24 { display: block; margin-top: 10px; text-align: center; font-size: 12px; color: var(--text-soft); }
+  @media (max-width: 760px) { .product-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -86,259 +35,116 @@
       <span>Peak Prime Flux</span>
     </a>
     <nav class="nav-links">
-      <a href="/#guides">What we publish</a>
+      <a href="/#products">Products</a>
       <a href="/pricing">Pricing</a>
-      <a href="/#how">How it works</a>
-      <a href="/about">Company</a>
+      <a href="/about">About</a>
+      <a href="/faq">FAQ</a>
       <a href="/contact">Contact</a>
     </nav>
-    <a href="/pricing" class="cta">See pricing</a>
   </div>
 </header>
 
-<main class="hero">
-  <div class="container">
-    <span class="pill"><span class="dot"></span> Peak Prime Flux LLC · Florida, United States</span>
-    <h1>Health guides written to be followed, not just read.</h1>
-    <p class="lead">
-      Peak Prime Flux LLC publishes a subscription library of digital health
-      and wellness guides on nutrition, movement, sleep, stress, and healthy
-      aging. Four plans, one catalog, cancel any time —
-      <strong>from $10.99 every 30 days</strong>.
-    </p>
-    <div class="hero-actions">
-      <a href="/pricing" class="cta">See the four plans</a>
-      <a href="/#guides" class="cta outline">What we publish</a>
-    </div>
-  </div>
-</main>
+<main>
 
-<!-- What we publish -->
-<section id="guides">
+<section class="hero">
   <div class="container">
-    <div class="section-grid">
-      <div>
-        <span class="eyebrow">What we publish</span>
-        <h2>Educational guides, delivered digitally.</h2>
-      </div>
-      <div>
-        <p class="section-lead">
-          Every item in the Peak Prime Flux LLC library is a step-by-step
-          digital program designed to be used, not just read. Four areas,
-          one shared catalog across all subscription tiers.
+    <span class="eyebrow">Florida LLC · EIN 36-5177446</span>
+    <h1>Digital education, delivered instantly.</h1>
+    <p class="hero-sub">
+      Peak Prime Flux LLC publishes three evergreen digital education
+      products. Every product is a one-time purchase in US dollars, with an
+      instant digital download after payment and a 30-day money-back
+      guarantee.
+    </p>
+    <a href="#products" class="cta">See our three products</a>
+  </div>
+</section>
+
+<section id="products">
+  <div class="container">
+    <span class="eyebrow">Three products</span>
+    <h2>One-time digital downloads.</h2>
+    <p>
+      Each product is sold on its own, delivered instantly by email after
+      payment. No subscription, no auto-renewal, no hidden terms.
+    </p>
+    <div class="product-grid">
+      <div class="product-card">
+        <h3>PasoFirme</h3>
+        <div class="price">$17</div>
+        <div class="one-time">one-time payment</div>
+        <p class="desc">
+          A Spanish-language illustrated activity workbook for older
+          adults, built around five volumes of ready-to-apply exercises
+          and daily routines. Instant PDF download.
         </p>
-
-        <div class="cards">
-          <div class="card">
-            <div class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v6a6 6 0 0 0 12 0V2"/><path d="M4 22h16"/></svg>
-            </div>
-            <h3>Nutrition</h3>
-            <p>Meal plans, shopping lists, and food guidance built around normal weeks — no extreme diets, no supplements.</p>
-          </div>
-          <div class="card">
-            <div class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M15 22v-4l-3-5-3 5v4"/><path d="M9 12l-3-3"/><path d="M15 12l3-3"/></svg>
-            </div>
-            <h3>Movement</h3>
-            <p>Twenty-minute home routines with easier and harder versions of every exercise. No gym equipment required.</p>
-          </div>
-          <div class="card">
-            <div class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-            </div>
-            <h3>Sleep &amp; stress</h3>
-            <p>Evening routines, breathing practices, and habit trackers to build sleep that holds through the week.</p>
-          </div>
-          <div class="card">
-            <div class="icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-            </div>
-            <h3>Healthy aging</h3>
-            <p>Programs for joints, balance, energy, and mobility — designed for adults over 40 who want to keep moving well.</p>
-          </div>
-        </div>
+        <a href="https://blakecheckout.vercel.app/?p=geriactiva_biblioteca_v1" class="cta" rel="noopener">Buy PasoFirme</a>
+      </div>
+      <div class="product-card">
+        <h3>QuickDish Full Access</h3>
+        <div class="price">$19.90</div>
+        <div class="one-time">one-time payment</div>
+        <p class="desc">
+          An English-language recipe handbook with 96 home-cooked meals,
+          weekly planner, and printable grocery list. Approved on the
+          Digistore24 US marketplace.
+        </p>
+        <a href="https://quickdishacess.com" class="cta" rel="noopener">Buy QuickDish</a>
+        <span class="ds24">Digistore24 US · product #771448</span>
+      </div>
+      <div class="product-card">
+        <h3>GoldenViral Full Access</h3>
+        <div class="price">$19.90</div>
+        <div class="one-time">one-time payment</div>
+        <p class="desc">
+          An English-language workbook on short-form video content
+          production for creators. Approved on the Digistore24 US
+          marketplace.
+        </p>
+        <a href="https://goldenviraltool.com/acess" class="cta" rel="noopener">Buy GoldenViral</a>
+        <span class="ds24">Digistore24 US · product #768972</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Plans preview — full 4-plan grid, mirrors /pricing -->
-<section id="plans-preview">
-  <div class="container">
-    <div style="max-width: 780px; margin: 0 auto 8px;">
-      <div style="text-align: center;">
-        <span class="eyebrow">Four plans</span>
-      </div>
-      <h2 style="text-align: center; margin: 0 auto 14px;">
-        Upgrade or extend your access.
-      </h2>
-      <p style="color: var(--text-soft); font-size: 17px; text-align: center; margin: 0 auto 8px;">
-        Every plan is a recurring subscription in US dollars, billed by
-        Peak Prime Flux LLC. Each higher tier includes everything in the
-        plans below it. Cancel any time by email.
-      </p>
-    </div>
-
-    <div class="pricing-grid">
-
-      <!-- Plan 1 -->
-      <div class="pricing-card">
-        <h3>Library Access</h3>
-        <div class="price">$10<span class="cents">.99</span></div>
-        <div class="period">Recurring · every 30 days</div>
-        <ul class="feature-list">
-          <li>Base library of guides &amp; short courses</li>
-          <li>Weekly new releases</li>
-          <li>Read on mobile, tablet &amp; desktop</li>
-          <li>Email support within one business day</li>
-          <li>Cancel any time by email</li>
-        </ul>
-        <a href="mailto:admin@peakprimefluxllc.online?subject=Library%20Access%20-%20start" class="cta">Start Library Access</a>
-      </div>
-
-      <!-- Plan 2 -->
-      <div class="pricing-card">
-        <h3>Quarterly + Archive</h3>
-        <div class="price">$17<span class="cents">.99</span></div>
-        <div class="period">Recurring · every 90 days</div>
-        <ul class="feature-list">
-          <li>Everything in Library Access</li>
-          <li>Full archive of past releases</li>
-          <li>Downloadable PDF workbooks</li>
-          <li>Priority weekday support</li>
-          <li>Cancel any time by email</li>
-        </ul>
-        <a href="mailto:admin@peakprimefluxllc.online?subject=Quarterly%20%2B%20Archive%20-%20start" class="cta">Unlock Quarterly</a>
-      </div>
-
-      <!-- Plan 3 -->
-      <div class="pricing-card">
-        <h3>Specialist Bundle + 42 Programs</h3>
-        <div class="price">$26<span class="cents">.99</span></div>
-        <div class="period">Recurring · every 30 days</div>
-        <ul class="feature-list">
-          <li>Everything in Quarterly + Archive</li>
-          <li>42 private practitioner programs</li>
-          <li>Dedicated member feed</li>
-          <li>Live Q&amp;A office hours twice a month</li>
-          <li>Cancel any time by email</li>
-        </ul>
-        <a href="mailto:admin@peakprimefluxllc.online?subject=Specialist%20Bundle%20%2B%2042%20Programs%20-%20start" class="cta">Unlock Specialist</a>
-      </div>
-
-      <!-- Plan 4 -->
-      <div class="pricing-card highlight">
-        <span class="top-badge">Top</span>
-        <h3>All-Access + Daily Drops</h3>
-        <div class="price">$47<span class="cents">.99</span></div>
-        <div class="period">Recurring · every 30 days</div>
-        <ul class="feature-list">
-          <li>Everything above</li>
-          <li>All-Access exclusive feed</li>
-          <li>Daily live drops from our editors</li>
-          <li>First look at new programs</li>
-          <li>Cancel any time by email</li>
-        </ul>
-        <a href="mailto:admin@peakprimefluxllc.online?subject=All-Access%20%2B%20Daily%20Drops%20-%20start" class="cta">Go All-Access</a>
-      </div>
-
-    </div>
-
-    <p style="margin-top: 28px; color: var(--text-mute); font-size: 13.5px; text-align: center;">
-      Prices are recurring charges for the stated period. Taxes may be added
-      at checkout. <a href="/pricing">Full comparison &amp; FAQ on the pricing page</a>.
-    </p>
-  </div>
-</section>
-
-<!-- How it works -->
 <section id="how">
   <div class="container">
-    <div class="section-grid">
-      <div>
-        <span class="eyebrow">How it works</span>
-        <h2>Four steps from subscribe to read.</h2>
-      </div>
-      <div>
-        <p class="section-lead">
-          Every plan is 100% digital. No app to install, nothing shipped
-          physically, no complicated setup.
-        </p>
-        <div class="cards">
-          <div class="card">
-            <h3>1. Choose a plan</h3>
-            <p>Pick one of the four plans on our <a href="/pricing">pricing page</a> — Library Access, Quarterly + Archive, Specialist Bundle, or All-Access.</p>
-          </div>
-          <div class="card">
-            <h3>2. Subscribe securely</h3>
-            <p>Checkout runs through a certified third-party payment processor. We never see or store your full card number.</p>
-          </div>
-          <div class="card">
-            <h3>3. Get instant access</h3>
-            <p>Access is delivered by email within a few minutes of a successful payment. No account to create elsewhere.</p>
-          </div>
-          <div class="card">
-            <h3>4. Cancel any time</h3>
-            <p>Not a fit? Email us to cancel. No further charges are taken, and refunds within 30 days of the most recent charge are granted on request.</p>
-          </div>
-        </div>
-      </div>
-    </div>
+    <span class="eyebrow">How it works</span>
+    <h2>From payment to download in under a minute.</h2>
+    <ol>
+      <li>Choose one of the three products above and click Buy.</li>
+      <li>Complete the one-time payment on the secure checkout page. We never see your card details.</li>
+      <li>You receive an email within one minute with the download link for the PDF content.</li>
+      <li>If anything goes wrong, email <a href="mailto:support@peakprimefluxllc.online">support@peakprimefluxllc.online</a> for a full refund within 30 days.</li>
+    </ol>
   </div>
 </section>
 
-<!-- Company -->
 <section id="company">
   <div class="container">
-    <div class="section-grid">
-      <div>
-        <span class="eyebrow">The company</span>
-        <h2>A Florida LLC in good standing.</h2>
-      </div>
-      <div>
-        <p class="section-lead">
-          Peak Prime Flux LLC is a United States limited liability company
-          registered with the Florida Department of State and the Internal
-          Revenue Service. All customer-facing details are listed publicly below.
-        </p>
-
-        <div class="info" style="margin-top: 28px;">
-          <div class="info-head">
-            <div class="title">Company registration</div>
-            <span class="badge"><span class="dot"></span> Active · In Good Standing</span>
-          </div>
-          <div class="info-grid">
-            <div class="info-row"><span class="k">Legal Name</span><span class="v">Peak Prime Flux LLC</span></div>
-            <div class="info-row"><span class="k">Entity Type</span><span class="v">Limited Liability Company (LLC)</span></div>
-            <div class="info-row"><span class="k">State of Formation</span><span class="v">Florida, United States</span></div>
-            <div class="info-row"><span class="k">Document Number</span><span class="v">L26000214226</span></div>
-            <div class="info-row"><span class="k">EIN (Federal Tax ID)</span><span class="v">36-5177446</span></div>
-            <div class="info-row"><span class="k">Date of Formation</span><span class="v">April 1, 2026</span></div>
-            <div class="info-row"><span class="k">Principal Office</span><span class="v">9380 SW 72nd St, Suite B 214<br/>Miami, FL 33173, United States</span></div>
-            <div class="info-row"><span class="k">Mailing Address</span><span class="v">7901 4th St N, Suite 300<br/>St. Petersburg, FL 33702, United States</span></div>
-            <div class="info-row"><span class="k">Customer Support</span><span class="v"><a href="mailto:admin@peakprimefluxllc.online">admin@peakprimefluxllc.online</a></span></div>
-            <div class="info-row"><span class="k">Operating Currency</span><span class="v">United States Dollar (USD)</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <span class="eyebrow">The company</span>
+    <h2>Peak Prime Flux LLC.</h2>
+    <p>
+      Peak Prime Flux LLC is a Florida limited liability company (Doc
+      L26000214226, EIN 36-5177446). We publish our products on our own
+      checkout at <code>blakecheckout.vercel.app</code> and on the
+      Digistore24 Inc. marketplace in the United States under vendor
+      5608025. All products are strictly informational. We make no
+      medical, financial, or earnings claims.
+    </p>
+    <p>
+      Need to reach us? <a href="/contact">Contact page</a> ·
+      <a href="mailto:support@peakprimefluxllc.online">support@peakprimefluxllc.online</a>
+      · +1 267-941-1000
+    </p>
   </div>
 </section>
 
-<section id="contact-cta">
-  <div class="container">
-    <div class="contact-box">
-      <div>
-        <h2>Questions before you subscribe?</h2>
-        <p>Our team responds to every email within one business day. If the FAQ doesn't answer your question, write to us directly.</p>
-      </div>
-      <a href="mailto:admin@peakprimefluxllc.online" class="cta">admin@peakprimefluxllc.online</a>
-    </div>
-  </div>
-</section>
+</main>
 
 <footer data-footer></footer>
+
 <script src="/assets/partials.js"></script>
 </body>
 </html>
